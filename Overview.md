@@ -5,6 +5,7 @@ This ResidentLookup window was built to read data out of a csv file or an xml fi
 To get the xml data this method uses an inbuilt method of the DataSet class called ReadXML. In the example I was using this was creating a data table with 1 column which contained the record with multiple values. To split these out it converts the record to a JObject from the Newtonsoft NuGet package. This is then used to recreate the data table in the format it needs to be and returns the data table. 
 
 To convert the string of data to the JObject i had to replace the = with : and also add commas after every parameter which was possible due to the carriage returns after each parameter. 
+
 **If more parameters need adding it must follow this logic.**
 
 ## GetCSVDataFile
