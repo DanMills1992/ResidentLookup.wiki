@@ -15,6 +15,7 @@ To make sure the column names matched the xml column names I first loop through 
 
 ## SearchButton_Click
 In the SearchButton_Click method which is triggered by the on click event of the search button. The program will first check whether data has been loaded correctly. If it hasn't it will do nothing as the program should already have informed the user of the issue. If the data was loaded correctly a query will be run on it to find all of the records that match the users input based. StreetName will be contained and is not case sensitive so the user does not need to input exactly what the StreetName is to find it. The HouseNumber will not be a container and will need to match exactly. The query will then order by the age field in descending order. 
+
 **The example data age ranges from 12 to 65 but if we got below 10 or above 99 this will cause issues with the sort due to age being a string. A string type is needed as values include "Not Known"**
 
 ## StreetNumberTextbox_KeyPress
